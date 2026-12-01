@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previous Games</title>
+    <link rel="stylesheet" href="PreviousGames.css">
+    <script src="PreviousGames.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>FullTime</h1>
+
+        <nav>
+            <ul>
+                <li><a href="FullTime.html">Home</a></li>
+                <li><a href="upcoming.html">Upcoming</a></li>
+                <li><a href="results.html">Results</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-intro">
+        <h2>Previous Games</h2>
+        <p>Look back at completed football matches and their results.</p>
+    </section>
+
+    <main class="past-section">
+
+        <div class="league-filter">
+            <label for="leagueSelect">Choose League:</label>
+
+            <select id="leagueSelect">
+                <option value="4328">Premier League</option>
+                <option value="4331">Bundesliga</option>
+                <option value="4332">Serie A</option>
+                <option value="4334">Ligue 1</option>
+                <option value="4335">La Liga</option>
+                <option value="4480">Champions League</option>
+            </select>
+        </div>
+
+        <div class="section-heading">
+            <h2 id="leagueName">Premier League</h2>
+            <span id="gameCount">Loading games...</span>
+        </div>
+
+        <div id="pastGamesList" class="past-games-list">
+            <p>Loading past games...</p>
+        </div>
+
+    </main>
+
+</body>
+</html>

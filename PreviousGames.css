@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0d10;
+    color: white;
+    font-family: "Times New Roman", serif;
+}
+
+header {
+    background: #15181e;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #e11d2e;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #e11d2e;
+}
+
+.page-intro {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.page-intro h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #e11d2e;
+}
+
+.page-intro p {
+    color: #aaa;
+}
+
+.past-section {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+    padding-bottom: 50px;
+}
+
+.league-filter {
+    margin-bottom: 30px;
+}
+
+.league-filter label {
+    margin-right: 10px;
+}
+
+.league-filter select {
+    padding: 10px;
+    background: #15181e;
+    color: white;
+    border: 1px solid #e11d2e;
+    border-radius: 5px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: #e11d2e;
+}
+
+#gameCount {
+    color: #aaa;
+}
+
+.past-games-list {
+    display: grid;
+    gap: 15px;
+}
+
+.past-game-card {
+    background: #15181e;
+    border: 1px solid #292d35;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.game-date {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.game-teams {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.game-teams h3 {
+    flex: 1;
+}
+
+.game-score {
+    color: #e11d2e;
+    white-space: nowrap;
+}
+
+.game-status {
+    color: #aaa;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .past-section {
+        width: 92%;
+    }
+
+    .game-teams h3 {
+        font-size: 15px;
+    }
+}

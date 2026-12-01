@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Documents/sulaiman"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "S Project"
+	}
+}

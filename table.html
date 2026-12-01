@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>League Table</title>
+
+    <link rel="stylesheet" href="table.css">
+    <script src="table.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>FullTime</h1>
+
+        <nav>
+            <ul>
+                <li><a href="FullTime.html">Home</a></li>
+                <li><a href="upcoming.html">Upcoming games</a></li>
+                <li><a href="results.html">Results</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-intro">
+        <span class="eyebrow">LEAGUE STANDINGS</span>
+        <h2>League Table</h2>
+        <p>Follow your favorite teams throughout the season.</p>
+    </section>
+
+    <main class="table-section">
+
+        <div class="table-heading">
+            <div>
+                <h2>League Standings</h2>
+                <p id="leagueName">English Premier League</p>
+            </div>
+
+            <span class="table-count" id="teamCount">
+                Loading table...
+            </span>
+        </div>
+
+        
+<div class="league-filter">
+    <label for="leagueSelect">Choose League:</label>
+
+    <select id="leagueSelect">
+        <option value="4328">Premier League</option>
+        <option value="4331">Bundesliga</option>
+        <option value="4332">Serie A</option>
+        <option value="4334">Ligue 1</option>
+        <option value="4335">La Liga</option>
+        <option value="4480">Champions League</option>
+    </select>
+</div>
+
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pos</th>
+                        <th>Club</th>
+                        <th>P</th>
+                        <th>W</th>
+                        <th>D</th>
+                        <th>L</th>
+                        <th>GD</th>
+                        <th>Pts</th>
+                    </tr>
+                </thead>
+
+                <tbody id="leagueTableBody">
+                    <tr>
+                        <td colspan="8">Loading league table...</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <p class="table-note">
+            P = Played | W = Wins | D = Draws | L = Losses |
+            GD = Goal Difference | Pts = Points
+        </p>
+
+    </main>
+
+</body>
+</html>

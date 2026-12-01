@@ -1,63 +1,94 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>FullTime</title>
-    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="FullTime.css">
+
+    <script src="FullTime.js" defer></script>
 </head>
+
 <body>
 
     <header>
-        <h1>FullTime</h1>
+
+        <h1>FULLTIME</h1>
+
         <nav>
-            <ul>    
-                <li><a href="upcoming.html">Upcoming games</a></li>
-                <li><a href="Results.html">Results</a></li>
+            <ul>
+                <li><a href="FullTime.html" class="active">Home</a></li>
+                <li><a href="upcoming.html">Upcoming Games</a></li>
+                <li><a href="results.html">Results</a></li>
             </ul>
         </nav>
+
     </header>
 
     <main>
-       <section class="welcome-and-intro">
-            <h2>Welcome</h2>
+        <section class="welcome">
+            <h2>Welcome to FullTime</h2>
             <p>Your ultimate destination for live soccer scores, match coverage, and league updates.</p>
         </section>
-
         <section>
-            <h2>Latest Soccer Updates</h2>
-            <div class="card-grid">
-                <article class="card">
-                    <div>
-                        <span class="box">Match Result</span>
-                        <h3>The champions vs Arsenal</h3>
-                        <div class="scoreboard">
-                            <span>Manchester United FC</span>
-                            <span class="score">10 - 0</span>
-                            <span>Arsenal FC</span>
-                        </div>
-                        <p>Domateing Man utd destroys Arsenal.</p>
-                    </div>
-                    <a href="Games.html" class="recap">Match Recap</a>
-                </article>
 
+            <h2>Latest Soccer Updates</h2>
+
+            <div class="card-grid">
+
+                <!-- Latest Match -->
                 <article class="card">
+
+                    <div>
+                        <span class="box">Latest Match</span>
+
+                        <h3>Latest Match Result</h3>
+
+                        <div class="scoreboard" id="latestMatch">
+                            <p>Loading latest match...</p>
+                        </div>
+
+                        <p id="matchDescription">Loading match information...</p>
+                    </div>
+
+                    <a href="recap.html" class="recap">Match Recap</a>
+
+                </article>
+                <article class="card">
+
                     <div>
                         <span class="box">League Standings</span>
+
                         <h3>Premier League Table</h3>
-                        <p>Check out top 4 standings, goal differences, and European spots.</p>
+
+                        <p>Check out the top four standings, goal differences, and European spots.</p>
                     </div>
+
                     <a href="Table.html" class="recap">View Table</a>
+
+                </article>
+                <article class="card">
+
+                    <div>
+                        <span class="box">Upcoming Games</span>
+
+                        <h3>Champions League Night</h3>
+
+                        <p>Check out upcoming Champions League matches and prepare for the next big game.</p>
+                    </div>
+
+                    <a href="PreviousGames.html" class="recap">Preview Match</a>
+
                 </article>
 
-                <article class="card">
-                    <div>
-                        <span class="box">Upcoming games</span>
-                        <h3>Champions League Night</h3>
-                        <p>Real Madrid vs Bayern Munich kicks off this Tuesday under the lights in madrid.</p>
-                    </div>
-                    <a href="PreviewMatches.html" class="recap">Preview Match</a>
-                </article>
             </div>
+
         </section>
+
     </main>
 
 </body>

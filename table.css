@@ -1,0 +1,210 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background: #0b0d10;
+    color: #f4f6f8;
+    line-height: 1.5;
+}
+
+/* Header */
+
+header {
+    background: #11141a;
+    padding: 20px 30px;
+    border-bottom: 3px solid #e11d2e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #ff2e43;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #eef1f4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff4d5e;
+}
+
+/* Introduction */
+
+.page-intro {
+    text-align: center;
+    padding: 44px 20px;
+    background: #0e1116;
+    border-bottom: 1px solid #1d222b;
+}
+
+.page-intro h2 {
+    margin: 8px 0 0;
+    font-size: 32px;
+}
+
+.page-intro p {
+    color: #c5cdd8;
+}
+
+.eyebrow {
+    color: #ff3b4e;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+/* League Table */
+
+.table-section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 24px;
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.table-heading h2 {
+    margin: 0;
+}
+
+.table-heading p {
+    color: #c5cdd8;
+    margin: 5px 0 0;
+}
+
+.table-count {
+    background: #241216;
+    color: #ff7a85;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* League Selector */
+
+.league-filter {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.league-filter label {
+    font-weight: bold;
+}
+
+.league-filter select {
+    background: #141820;
+    color: #ffffff;
+    border: 1px solid #2b313c;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+/* Table */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: #141820;
+    border: 1px solid #2b313c;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+    text-align: center;
+}
+
+thead {
+    background: #1c222c;
+}
+
+th {
+    color: #ff5364;
+    padding: 16px 12px;
+    font-size: 14px;
+}
+
+td {
+    padding: 14px 12px;
+    border-top: 1px solid #2b313c;
+}
+
+tbody tr:hover {
+    background: #202631;
+}
+
+.club-name {
+    text-align: left;
+    font-weight: bold;
+}
+
+.points {
+    color: #ff5364;
+    font-weight: bold;
+}
+
+/* Table Notes */
+
+.table-note {
+    color: #aeb8c5;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 16px 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .table-section {
+        padding: 25px 12px;
+    }
+
+    .page-intro h2 {
+        font-size: 27px;
+    }
+
+}

@@ -1,0 +1,283 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background: #0b0d10;
+    color: #f4f6f8;
+    line-height: 1.5;
+}
+
+header {
+    background: #11141a;
+    padding: 20px 30px;
+    border-bottom: 3px solid #e11d2e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #ff2e43;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #eef1f4;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: #ff4d5e;
+    outline: none;
+}
+
+.page-intro {
+    text-align: center;
+    padding: 44px 20px;
+    background: #0e1116;
+    border-bottom: 1px solid #1d222b;
+}
+
+.page-intro h2 {
+    margin: 8px 0 0;
+    font-size: 32px;
+}
+
+.intro-text {
+    margin: 8px 0 0;
+    color: #c5cdd8;
+}
+
+.eyebrow {
+    color: #ff3b4e;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.recap-section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 32px 24px;
+    display: grid;
+    gap: 20px;
+}
+
+.summary-card,
+.recap-card {
+    background: #141820;
+    border: 1px solid #2b313c;
+    border-radius: 10px;
+    padding: 22px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.summary-card:hover,
+.recap-card:hover {
+    border-color: #ff3b4e;
+    transform: translateY(-2px);
+}
+
+.card-top,
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.section-heading {
+    margin-bottom: 16px;
+}
+
+.section-heading h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.competition,
+.match-meta {
+    color: #c5cdd8;
+    font-size: 13px;
+}
+
+.status,
+.outcome-tag,
+.badge,
+.minute {
+    background: #241216;
+    color: #ff7a85;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.scoreboard {
+    display: grid;
+    grid-template-columns: 1fr 140px 1fr;
+    text-align: center;
+    align-items: center;
+    gap: 16px;
+    margin: 18px 0;
+}
+
+.team,
+.score-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.team strong {
+    font-size: 20px;
+}
+
+.score {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.lead-summary {
+    margin: 16px 0 0;
+    padding-top: 15px;
+    border-top: 1px solid #2b313c;
+    color: #eef1f4;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.timeline-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.timeline-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #2b313c;
+    color: #eef1f4;
+    font-size: 14px;
+}
+
+.timeline-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.stat-toggle-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.stat-btn,
+.notes-toggle {
+    background: #241216;
+    color: #ff7a85;
+    border: 1px solid #2b313c;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.stat-btn:hover,
+.stat-btn:focus-visible,
+.notes-toggle:hover,
+.notes-toggle:focus-visible {
+    border-color: #ff3b4e;
+    color: #ffffff;
+    outline: none;
+}
+
+.stat-btn.active {
+    background: #d91b2c;
+    border-color: #ff3b4e;
+    color: #ffffff;
+}
+
+.stats-list {
+    display: grid;
+    gap: 12px;
+}
+
+.stat-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 60px;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #2b313c;
+    font-weight: bold;
+}
+
+.stat-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.stat-label {
+    color: #c5cdd8;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.notes-body p {
+    margin: 0;
+    color: #eef1f4;
+}
+
+@media (max-width: 768px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 16px 20px;
+    }
+
+    .scoreboard {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .score {
+        font-size: 24px;
+    }
+}
