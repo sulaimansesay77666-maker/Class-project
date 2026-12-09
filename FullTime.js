@@ -1,21 +1,21 @@
-
 const latestMatch = document.querySelector("#latestMatch");
 const matchDescription = document.querySelector("#matchDescription");
 
-const apiURL = "https://www.thesportsdb.com/api/v1/json/123/eventspastleague.php?id=4328";
+const homeApiURL = "https://www.thesportsdb.com/api/v1/json/123/eventspastleague.php?id=4328";
 
 async function getLatestMatch() {
-
     try {
+        const response = await fetch(homeApiURL);
 
-        const response = await fetch(apiURL);
+        if (!response.ok) {
+            throw new Error("Could not connect to API");
+        }
+
         const data = await response.json();
 
         if (!data.events || data.events.length === 0) {
-
             latestMatch.textContent = "No recent matches found.";
             matchDescription.textContent = "Check back later for updates.";
-
             return;
         }
 
@@ -28,18 +28,17 @@ async function getLatestMatch() {
         `;
 
         matchDescription.textContent =
-            match.strHomeTeam + " played " + match.strAwayTeam +
-            " in the " + match.strLeague + ".";
-
+            match.strHomeTeam +
+            " played " +
+            match.strAwayTeam +
+            " in the " +
+            match.strLeague +
+            ".";
     } catch (error) {
-
         latestMatch.textContent = "Unable to load match.";
         matchDescription.textContent = "Please try again later.";
-
-        console.log("API Error:", error);
-
+        console.error("API Error:", error);
     }
-
 }
 
 getLatestMatch();
